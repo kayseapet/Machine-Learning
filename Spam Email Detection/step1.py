@@ -32,6 +32,9 @@ merged_ds["text"] = (
     .str.strip() #strip ending
     )
 
+# remove rows that became empty strings after stripping headers/whitespace (change post step 3 error)
+merged_ds = merged_ds[merged_ds['text'] != ''].reset_index(drop=True)
+merged_ds.to_csv('Spam Email Detection/clean_data.csv', index=False)
 
 # remove duplicates from the merged dataset: both exact and dupes with conflicting labels
 exact_dupes = merged_ds.duplicated(subset=['text', 'label']).sum()
