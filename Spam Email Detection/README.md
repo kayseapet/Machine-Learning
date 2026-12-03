@@ -3,17 +3,21 @@
 Build a supervised machine learning classification system in Python to distinguish between **Spam** (`1`) and **Ham** (`0`) emails, evaluate candidate models using stratified validation, and generate predictions for an unlabeled test set.
 
 ---
-
 ## Environment & Reproducibility
-* **Python Version:** 3.11
-* **Dependencies:** `pandas` *(update with exact versions from `pip freeze` once `scikit-learn` and `numpy` are installed)*
-* **Random Seed:** `42` *(to be applied in Step 2 for stratified splitting and model initialization)*
+
+> **Compliance Note:** Built exclusively using standard Python machine learning libraries (`pandas`, `numpy`, `scikit-learn`) on the provided training datasets. No external labeled datasets or pretrained language models are used.
+
+* **Python Version:** 3.11 (isolated virtual environment `.venv`)
+* **Dependencies:** `pandas`, `numpy`, `scikit-learn` *(see `requirements.txt` generated via `.venv/bin/python -m pip freeze > requirements.txt`)*
+* **Controlled Randomness:** Fixed seed `random_state=42` applied to `StratifiedKFold` (Step 2) and all stochastic classifiers/solvers (Step 4).
 * **Execution Instructions:**
   ```bash
-  source .venv/bin/activate
+  # Step 1: Schema alignment, text normalization, and deduplication -> outputs clean_data.csv
   .venv/bin/python "Spam Email Detection/step1.py"
-    ```
 
+  # Step 2: Target encoding (ham=0, spam=1) and 5-fold stratified split verification
+  .venv/bin/python "Spam Email Detection/step2.py"
+  ```
 ---
 
 ## Project Roadmap
