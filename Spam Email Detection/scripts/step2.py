@@ -4,7 +4,7 @@ from sklearn.model_selection import StratifiedKFold # pyright: ignore[reportMiss
 import numpy as np
 
 # load our clean data
-dc = pd.read_csv('Spam Email Detection/clean_data.csv')
+dc = pd.read_csv('results/clean_data.csv')
 
 # seperate the data into two: features (x) and expected value (y)
 x = dc['text']
@@ -39,6 +39,6 @@ for fold, (train_i, val_i) in enumerate(strat_k.split(x,y), start= 1):
 '''
 to run, use command in terminal:
 
-.venv/bin/python "Spam Email Detection/step2.py"
+.venv/bin/python "scripts/step2.py"
 
 '''

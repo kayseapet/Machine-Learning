@@ -6,7 +6,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 import numpy as np
 
 # Copy the first half of step2:
-dc = pd.read_csv('Spam Email Detection/clean_data.csv')
+dc = pd.read_csv('results/clean_data.csv')
 x = dc['text']# seperate the data into two: features (x) and expected value (y)
 y = dc['label'].map({'ham': 0, 'spam': 1}).astype(int)
 strat_k = StratifiedKFold(n_splits = 5,shuffle= True, random_state = 42)# make the stratified k-fold splitter
@@ -35,6 +35,6 @@ for fold, (train_i, val_i) in enumerate(strat_k.split(x,y), start=1):
 '''
 to run, use command in terminal:
 
-.venv/bin/python "Spam Email Detection/step3.py"
+.venv/bin/python "scripts/step3.py"
 
 '''

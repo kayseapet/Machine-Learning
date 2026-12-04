@@ -1,0 +1,29 @@
+model: multinomial nb
+  best hyperparameters : {'clf__alpha': 0.1}
+  acccuracy             : 0.9591 ± 0.0049
+  macro-F1             : 0.9372 ± 0.0083
+  spam Precision       : 0.9496 ± 0.0074
+  spam Recall          : 0.8558 ± 0.0245
+  spam F1-Score        : 0.9001 ± 0.0135
+  sam False Pos. Rate  : 0.0125 ± 0.0020
+----------------------------------------------------------
+model: logistic regression
+  best hyperparameters : {'clf__C': 10.0}
+  acccuracy             : 0.9543 ± 0.0123
+  macro-F1             : 0.9279 ± 0.0217
+  spam Precision       : 0.9646 ± 0.0034
+  spam Recall          : 0.8181 ± 0.0578
+  spam F1-Score        : 0.8842 ± 0.0361
+  sam False Pos. Rate  : 0.0082 ± 0.0007
+----------------------------------------------------------
+model: linear svm (linearsvc)
+  best hyperparameters : {'clf__C': 5.0}
+  acccuracy             : 0.9603 ± 0.0105
+  macro-F1             : 0.9384 ± 0.0179
+  spam Precision       : 0.9579 ± 0.0072
+  spam Recall          : 0.8536 ± 0.0519
+  spam F1-Score        : 0.9018 ± 0.0295
+  sam False Pos. Rate  : 0.0104 ± 0.0020
+----------------------------------------------------------
+
+selected best model for step 5: linear svm (linearsvc) with {'clf__C': 5.0} (spam f1 = 0.9018)

@@ -1,0 +1,12 @@
+0    0
+1    0
+2    0
+3    0
+4    0
+Name: label, dtype: int64
+overall spam proportion: 0.2159
+fold 1: train=3341 (spam=0.2158) | val=836 (spam=0.2165)
+fold 2: train=3341 (spam=0.2158) | val=836 (spam=0.2165)
+fold 3: train=3342 (spam=0.2160) | val=835 (spam=0.2156)
+fold 4: train=3342 (spam=0.2160) | val=835 (spam=0.2156)
+fold 5: train=3342 (spam=0.2160) | val=835 (spam=0.2156)

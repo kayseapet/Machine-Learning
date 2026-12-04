@@ -3,10 +3,10 @@
 import pandas as pd  # pyright: ignore[reportMissingModuleSource]
 
 # load the first dataset
-ds1 = pd.read_csv('Spam Email Detection/Original Training Datasets/spam_train1.csv')
+ds1 = pd.read_csv('Original Training Datasets/spam_train1.csv')
 
 # load 2nd dataset
-ds2 = pd.read_csv('Spam Email Detection/Original Training Datasets/spam_train2.csv')
+ds2 = pd.read_csv('Original Training Datasets/spam_train2.csv')
 
 # clean up the columns! only the two with the spam vs ham and email content
                     # v rename ds1 columns to match ds2 for easy merge
@@ -18,7 +18,8 @@ merged_ds = pd.concat([ds1, ds2], ignore_index=True) #ignore index resets the ro
 
 
 # check it worked:
-print(f"correct length: {merged_ds.shape[0] == ds1.shape[0] + ds2.shape[0]} ") # should return true
+total_rows =  ds1.shape[0] + ds2.shape[0]
+print(f"correct length: {merged_ds.shape[0] == total_rows} ") # should return true
 print(merged_ds.head(), "\n", ds1.head()) # should be equal (except for columns)
 print(merged_ds.tail(), "\n", ds2.tail()) # should be equal (except for columns)
 
@@ -32,9 +33,11 @@ merged_ds["text"] = (
     .str.strip() #strip ending
     )
 
-# remove rows that became empty strings after stripping headers/whitespace (change post step 3 error)
+# count and remove empty/null rows after normalization
+before_empty_drop = len(merged_ds)
+merged_ds = merged_ds.dropna(subset=['text', 'label'])
 merged_ds = merged_ds[merged_ds['text'] != ''].reset_index(drop=True)
-merged_ds.to_csv('Spam Email Detection/clean_data.csv', index=False)
+empty_removed = before_empty_drop - len(merged_ds)
 
 # remove duplicates from the merged dataset: both exact and dupes with conflicting labels
 exact_dupes = merged_ds.duplicated(subset=['text', 'label']).sum()
@@ -46,17 +49,19 @@ merged_ds = merged_ds.drop_duplicates(subset=['text'], keep=False, ignore_index=
 # check it worked:
 print(f"exact duplicates removed: {exact_dupes}")
 print(f"conflicting label rows removed: {conflict_dupes}")
-print(f"all rows accounted for: {merged_ds.shape[0]== ds1.shape[0] + ds2.shape[0] - exact_dupes - conflict_dupes}") # should be true
+all_accounted_for = (len(merged_ds) + empty_removed + exact_dupes + conflict_dupes == total_rows)
+print(f"empty rows removed: {empty_removed}")
+print(f"all rows accounted for: {all_accounted_for}") # should be true
 print(f"final clean dataset shape: {merged_ds.shape}")
 print(merged_ds['label'].value_counts())
 print(merged_ds.tail())
 
 # export and save as a csv file
-merged_ds.to_csv('Spam Email Detection/clean_data.csv')
+merged_ds.to_csv('results/clean_data.csv')
 
 '''
 to run, use command in terminal:
 
-.venv/bin/python "Spam Email Detection/step1.py"
+.venv/bin/python "scripts/step1.py"
 
 '''

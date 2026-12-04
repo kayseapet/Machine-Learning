@@ -1,0 +1,30 @@
+Fold 1 | Vocab size |V|: 39412
+ both train and val matrices have the same vocab size: True
+ sparsity: 0.002183
+ top IDF features: 
+ ['ì_ wan' '00 157006' '00 03' '00 02' '00 000' 'ìï in' 'blanca lopez'
+ 'blanc bvgari' 'blame rather' 'blair']
+Fold 2 | Vocab size |V|: 38846
+ both train and val matrices have the same vocab size: True
+ sparsity: 0.002178
+ top IDF features: 
+ ['00 02' '00 03' 'ìï still' 'ìï ma' '00 bob' '00 can' '00 corel' '00 deal'
+ '00 decrease' '00 delphi']
+Fold 3 | Vocab size |V|: 40190
+ both train and val matrices have the same vocab size: True
+ sparsity: 0.002162
+ top IDF features: 
+ ['00 157006' '00 166523' 'ìï ma' 'ìï in' '00 170133' '00 call' '00 corel'
+ '00 deal' '00 decrease' '00 delphi']
+Fold 4 | Vocab size |V|: 37367
+ both train and val matrices have the same vocab size: True
+ sparsity: 0.002200
+ top IDF features: 
+ ['ì_ then' '00 000' 'ì_ send' 'ìï still' 'ìï in' 'ì_ not' '00 10'
+ 'felicia subject' 'felicia' 'fees to']
+Fold 5 | Vocab size |V|: 40094
+ both train and val matrices have the same vocab size: True
+ sparsity: 0.002162
+ top IDF features: 
+ ['00 000' 'û_' '00 02' 'ì_ wan' '00 03' '00 157006' 'ì_ send' '00 all'
+ '00 are' '00 bob']

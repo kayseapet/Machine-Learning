@@ -1,0 +1,5 @@
+prediction count matches test rows: True
+predictions are strictly 0s and 1s: True
+saved 6447 predictions to Peters_Spam.txt
+predicted ham (0): 5265 (81.67%)
+predicted spam (1): 1182 (18.33%)
