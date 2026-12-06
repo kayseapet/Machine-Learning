@@ -1,0 +1,32 @@
+running clustering configurations (k = 7):
+
+config: kmeans_std
+silhouette score: 0.3094
+cluster sizes: c0:1769, c1:2032, c2:2480, c3:3112, c4:3157, c5:520, c6:541
+
+config: kmeans_pca
+silhouette score: 0.3277
+cluster sizes: c0:519, c1:3262, c2:2476, c3:2021, c4:521, c5:3042, c6:1770
+
+config: agg_ward_std
+silhouette score: 0.2839
+cluster sizes: c0:3036, c1:1677, c2:3063, c3:1918, c4:3278, c5:522, c6:117
+
+config: agg_ward_pca
+silhouette score: 0.2977
+cluster sizes: c0:1632, c1:3930, c2:662, c3:1733, c4:2350, c5:523, c6:2781
+
+clustering comparison summary:
+configuration  dimensions  silhouette_score  min_cluster_size  max_cluster_size
+   kmeans_std          16            0.3094               520              3157
+   kmeans_pca           4            0.3277               519              3262
+ agg_ward_std          16            0.2839               117              3278
+ agg_ward_pca           4            0.2977               523              3930
+
+running verification checks:
+assignments row count matches 13611: True
+all 4 configurations generated: True
+every configuration produced exactly 7 clusters: True
+no missing cluster assignments: True
+
+saved cluster assignments to results/cluster_assignments.csv

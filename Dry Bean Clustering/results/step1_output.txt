@@ -1,0 +1,30 @@
+loaded dataset shape: (13611, 18)
+total missing values: 0
+exact duplicate rows found (retained): 68
+
+feature summary statistics:
+                        min         50%        mean          max         std
+Area             20420.0000  44652.0000  53048.2845  254616.0000  29324.0957
+Perimeter          524.7360    794.9410    855.2835    1985.3700    214.2897
+MajorAxisLength    183.6012    296.8834    320.1419     738.8602     85.6942
+MinorAxisLength    122.5127    192.4317    202.2707     460.1985     44.9701
+AspectRation         1.0249      1.5511      1.5832       2.4303      0.2467
+Eccentricity         0.2190      0.7644      0.7509       0.9114      0.0920
+ConvexArea       20684.0000  45178.0000  53768.2002  263261.0000  29774.9158
+EquivDiameter      161.2438    238.4380    253.0642     569.3744     59.1771
+Extent               0.5553      0.7599      0.7497       0.8662      0.0491
+Solidity             0.9192      0.9883      0.9871       0.9947      0.0047
+roundness            0.4896      0.8832      0.8733       0.9907      0.0595
+Compactness          0.6406      0.8013      0.7999       0.9873      0.0617
+ShapeFactor1         0.0028      0.0066      0.0066       0.0105      0.0011
+ShapeFactor2         0.0006      0.0017      0.0017       0.0037      0.0006
+ShapeFactor3         0.4103      0.6420      0.6436       0.9748      0.0990
+ShapeFactor4         0.9477      0.9964      0.9951       0.9997      0.0044
+
+running verification checks:
+row count matches 13611: True
+feature count matches 16: True
+class column removed: True
+sample_id range is 1 to 13611: True
+
+saved cleaned features to results/clean_beans.csv

@@ -1,0 +1,26 @@
+explained variance ratio per component:
+pc01: individual = 0.5547, cumulative = 0.5547
+pc02: individual = 0.2643, cumulative = 0.8190
+pc03: individual = 0.0801, cumulative = 0.8990
+pc04: individual = 0.0511, cumulative = 0.9502
+pc05: individual = 0.0274, cumulative = 0.9776
+pc06: individual = 0.0115, cumulative = 0.9891
+pc07: individual = 0.0070, cumulative = 0.9960
+pc08: individual = 0.0033, cumulative = 0.9993
+pc09: individual = 0.0005, cumulative = 0.9998
+pc10: individual = 0.0001, cumulative = 0.9999
+pc11: individual = 0.0001, cumulative = 1.0000
+pc12: individual = 0.0000, cumulative = 1.0000
+pc13: individual = 0.0000, cumulative = 1.0000
+pc14: individual = 0.0000, cumulative = 1.0000
+pc15: individual = 0.0000, cumulative = 1.0000
+pc16: individual = 0.0000, cumulative = 1.0000
+
+selected p = 4 components for 95% threshold (cumulative variance = 0.9502)
+
+running verification checks:
+standardized means close to 0 (max error 0.000000): True
+standardized stds close to 1 (max error 0.000000): True
+standardized array shape matches (13611, 16): True
+pca clustering array shape matches (13611, 4): True
+pca 2d viz array shape matches (13611, 2): True

@@ -1,0 +1,23 @@
+2d visualization pca explained variance: pc1=0.5547, pc2=0.2643, total=0.8190
+saved 2d pca plot to results/kmeans_pca_2d.png
+saved 2d pca plot to results/agg_ward_pca_2d.png
+
+original feature means by cluster (kmeans_pca):
+            count         Area  Perimeter  MajorAxisLength  MinorAxisLength  AspectRation  Eccentricity   ConvexArea  EquivDiameter  Extent  Solidity  roundness  Compactness  ShapeFactor1  ShapeFactor2  ShapeFactor3  ShapeFactor4
+cluster_id                                                                                                                                                                                                                           
+0             519   63737.4239   998.9211         380.6513         214.7805        1.7793        0.8207   65511.0096       283.0049  0.7292    0.9727     0.7934       0.7453        0.0061        0.0012        0.5569        0.9817
+1            3262   31926.9733   661.6994         244.4658         165.9942        1.4755        0.7319   32297.3786       201.0794  0.7568    0.9884     0.9117       0.8229        0.0077        0.0022        0.6777        0.9971
+2            2476   74340.8930  1061.7125         395.7280         240.2802        1.6510        0.7894   75462.6607       307.0804  0.7573    0.9851     0.8271       0.7778        0.0054        0.0012        0.6061        0.9935
+3            2021   39389.1598   721.7447         248.5467         201.3853        1.2349        0.5787   39772.0975       223.4650  0.7730    0.9904     0.9471       0.9000        0.0064        0.0026        0.8106        0.9983
+4             521  173556.8234  1586.0151         593.2491         374.4442        1.5854        0.7704  175881.7102       469.0430  0.7766    0.9869     0.8643       0.7927        0.0034        0.0008        0.6293        0.9919
+5            3042   44601.7788   796.3250         299.1064         190.1372        1.5760        0.7699   45147.3567       237.8696  0.7471    0.9879     0.8814       0.7958        0.0068        0.0017        0.6337        0.9957
+6            1770   53694.5944   919.8751         373.6415         183.4725        2.0391        0.8698   54399.5045       260.8654  0.7022    0.9870     0.7949       0.6990        0.0070        0.0010        0.4890        0.9936
+
+running verification checks:
+final csv row count matches 13611: True
+final csv columns match ['sample_id', 'Class_id']: True
+sample_id preserved in exact 1..13611 order: True
+unique cluster ids count matches 7: True
+no missing values in final csv: True
+
+saved final cluster assignments to Peters_DryBeanClusters.csv
